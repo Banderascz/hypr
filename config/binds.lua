@@ -6,6 +6,8 @@ local launchPrefix = "uwsm app -- " -- if you are not using UWSM, make this empt
 ---- WINDOW MANAGEMENT ----
 ---------------------------
 
+hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("systemctl suspend"))
+
 -- Window manipulation
 hl.bind(mainMod .. " + Escape", hl.dsp.exec_cmd("hyprctl kill"))
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())

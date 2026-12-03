@@ -1,7 +1,7 @@
 -- Window rules wiki https://wiki.hypr.land/Configuring/Basics/Window-Rules/
 
 -- Generic floating position
-hl.window_rule({ match = { float = true }, center = true })
+hl.window_rule({ match = { float = true, title = "negative:^$" }, center = true })
 
 -- Picture-in-Picture
 hl.window_rule({
@@ -66,16 +66,6 @@ hl.window_rule({ match = { class = "^(org\\.kde\\.keditfiletype)$" }, float = tr
 hl.window_rule({
 	match = { class = "^(org\\.kde\\.ark)$" },
 	size = { "max(monitor_w, monitor_h)*0.40", "min(monitor_w, monitor_h)*0.40" },
-})
-hl.window_rule({
-	match = { class = "^(.*satty.*)$" },
-	min_size = { "max(monitor_w, monitor_h)*0.35", "min(monitor_w, monitor_h)*0.35" },
-	float = true,
-})
-hl.window_rule({
-	match = { class = "^(dev\\.)?(noctalia\\.Noctalia(\\.Settings)?)$" },
-	float = true,
-	size = { "monitor_w*0.70", "monitor_h*0.70" },
 })
 hl.window_rule({
 	match = {
